@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to my personal blog.">
+    <title>My Personal Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- WEBSITE HEADER -->
+    <header class="site-header" id="top">
+        <div class="header-content">
+            <a class="logo" href="#home">My Personal Blog</a>
+
+            <nav class="navbar">
+    <div class="logo">My Personal Blog</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO MY WORLD</p>
+                <h1>Welcome Home</h1>
+                <p>
+                    Welcome to my personal website!
+                    This is a place where I share my stories,
+                    thoughts, experiences and ideas.
+                </p>
+                <a href="#blog" class="primary-button">
+                    Explore My Blog
+                </a>
+            </div>
+        </section>
+
+        <!-- BLOG SECTION -->
+        <section id="blog" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">MY LATEST STORIES</p>
+                <h2>My Blog Posts</h2>
+                <p>Read my latest thoughts and experiences.</p>
+            </div>
+
+            <div class="blog-grid">
+
+                <article class="post-card">
+                    <div class="post-content">
+                        <span class="post-category">Personal Life</span>
+                        <h3>My First Post</h3>
+                        <p>
+                            Welcome to my personal blog!
+                            This is where I share my thoughts
+                            and experiences.
+                        </p>
+
+                        <div class="post-extra" hidden>
+                            <p>
+                                Life is a beautiful journey filled
+                                with lessons, opportunities and
+                                wonderful experiences.
+
+                                I created this blog to share my
+                                journey and connect with readers.
+                            </p>
+                        </div>
+
+                        <button class="read-more" type="button">
+                            Read More
+                        </button>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-content">
+                        <span class="post-category">Inspiration</span>
+                        <h3>My Second Post</h3>
+                        <p>
+                            Today is another beautiful day
+                            to learn something new.
+                        </p>
+
+                        <div class="post-extra" hidden>
+                            <p>
+                                Every day gives us another
+                                opportunity to grow, improve
+                                ourselves and achieve our dreams.
+
+                                Never stop learning and believing
+                                in yourself.
+                            </p>
+                        </div>
+
+                        <button class="read-more" type="button">
+                            Read More
+                        </button>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-content">
+                        <span class="post-category">My Journey</span>
+                        <h3>My Third Post</h3>
+                        <p>
+                            Welcome to another exciting chapter
+                            of my life.
+                        </p>
+
+                        <div class="post-extra" hidden>
+                            <p>
+                                Every experience has something
+                                valuable to teach us.
+
+                                Thank you for being part of
+                                my journey.
+                            </p>
+                        </div>
+
+                        <button class="read-more" type="button">
+                            Read More
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-avatar">ME</div>
+
+                <div>
+                    <h3>Hello, welcome to my website!</h3>
+                    <p>
+                        I am happy to have you here.
+
+                        This is my personal space where I share
+                        my interests, stories, experiences and
+                        everything I love.
+                    </p>
+                    <p>
+                        Thank you for visiting my website.
+                        I hope you enjoy reading my posts.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+                <p>I would love to hear from you.</p>
+            </div>
+
+            <form id="contactForm" class="contact-form">
+
+                <label for="name">Your Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Your Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="message">Your Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="primary-button">
+                    Submit Message
+                </button>
+
+                <p id="formStatus" role="status"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 My Personal Blog. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+</body>
+</html>
